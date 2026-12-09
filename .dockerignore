@@ -1,0 +1,14 @@
+.git
+.github
+.vscode
+venv
+.venv
+__pycache__
+*.pyc
+.env
+.pytest_cache
+.coverage
+htmlcov
+*.db
+uploads/*
+!uploads/.gitkeep
